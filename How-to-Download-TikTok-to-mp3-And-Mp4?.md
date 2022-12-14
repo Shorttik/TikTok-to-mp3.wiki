@@ -1,0 +1,11 @@
+# How to Download TikTok to mp3 And Mp4?
+
+![TikTok to mp3](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOCRySaRqIkaRDz0Yf3dTAQcwyNJ7fC2Lmauf_j260S0d0tPf_UzWZNyfQoQDedbay9JalhSZ_vuGubQlgcU1XNuzxeJnUFK5YIKyERnu4g0xyN1zyZTMegnhdzuJCjJ56RCas8HzjYZ0GcM46dla7qlHe6_19-GINsb2qnrmEXeZAdJXoyc8GUrNfzA/w616-h331/Screenshot%202022-12-13%20174950.jpg)
+
+`Website link: [TikTok to mp3](https://shorttik.io/) You can download TikTok videos in MP3 & TikTok audio downloader with the help of this tool
+> Find a TikTok Video
+> Want to save up any of these videos while using TikTok?
+> Copy the link
+> Whichever video you want to download click on the (Share Button) of the desired video and (Copy The Video link)
+> Download
+> Go back to (Shorttik.io) paste the video link on the box and click on the "Download Button"
